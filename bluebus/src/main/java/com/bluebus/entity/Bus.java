@@ -1,0 +1,56 @@
+package com.bluebus.entity;
+
+import java.sql.Date;
+
+public class Bus {
+    private int id;
+    private String busName;
+    private String busNumber;
+    private String fromCity;
+    private String toCity;
+    private String departureTime;
+    private String arrivalTime;
+    private int totalSeats;
+    private int availableSeats;
+    private double price;
+    private String busType;
+    private Date travelDate;
+
+    public Bus() {}
+
+    public int getId() { return id; }
+    public void setId(int id) { this.id = id; }
+
+    public String getBusName() { return busName; }
+    public void setBusName(String busName) { this.busName = busName; }
+
+    public String getBusNumber() { return busNumber; }
+    public void setBusNumber(String busNumber) { this.busNumber = busNumber; }
+
+    public String getFromCity() { return fromCity; }
+    public void setFromCity(String fromCity) { this.fromCity = fromCity; }
+
+    public String getToCity() { return toCity; }
+    public void setToCity(String toCity) { this.toCity = toCity; }
+
+    public String getDepartureTime() { return departureTime; }
+    public void setDepartureTime(String departureTime) { this.departureTime = departureTime; }
+
+    public String getArrivalTime() { return arrivalTime; }
+    public void setArrivalTime(String arrivalTime) { this.arrivalTime = arrivalTime; }
+
+    public int getTotalSeats() { return totalSeats; }
+    public void setTotalSeats(int totalSeats) { this.totalSeats = totalSeats; }
+
+    public int getAvailableSeats() { return availableSeats; }
+    public void setAvailableSeats(int availableSeats) { this.availableSeats = availableSeats; }
+
+    public double getPrice() { return price; }
+    public void setPrice(double price) { this.price = price; }
+
+    public String getBusType() { return busType; }
+    public void setBusType(String busType) { this.busType = busType; }
+
+    public Date getTravelDate() { return travelDate; }
+    public void setTravelDate(Date travelDate) { this.travelDate = travelDate; }
+}
